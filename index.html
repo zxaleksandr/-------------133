@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dwello</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== СЕКЦИЯ 1: ШАПКА И ГЛАВНЫЙ ЭКРАН ===== -->
+  <section class="hero" id="home">
+    <div class="container hero-box">
+
+      <header class="header">
+        <a href="#home"><img src="images/logo.png" alt="Dwello" class="logo"></a>
+
+        <nav class="menu">
+          <a href="#home">Home</a>
+          <a href="#why">Service</a>
+          <a href="#about">Agents</a>
+          <a href="#questions">Contact</a>
+        </nav>
+
+        <div class="header-right">
+          <a href="#search"><img src="images/icon-search.png" alt="Search"></a>
+          <a href="#questions"><img src="images/icon-user.png" alt="Profile"></a>
+          <a href="#questions" class="btn">Sign up</a>
+        </div>
+      </header>
+
+      <div class="hero-text">
+        <h1>Find Your Dream Home</h1>
+        <p>Explore our curated selection of exquisite properties meticulously tailored to your unique dream home vision</p>
+        <a href="#questions" class="btn btn-big">Sign up</a>
+      </div>
+
+      <img src="images/hero.png" alt="Modern house" class="hero-img">
+    </div>
+
+    <!-- ===== СЕКЦИЯ 2: ПОИСК ===== -->
+    <form class="search" id="search" action="#questions">
+      <select class="select-location">
+        <option value="">Location</option>
+        <option>San Francisco</option>
+        <option>Beverly Hills</option>
+        <option>Palo Alto</option>
+      </select>
+      <select class="select-type">
+        <option value="">Type</option>
+        <option>House</option>
+        <option>Apartment</option>
+        <option>Villa</option>
+      </select>
+      <select class="select-price">
+        <option value="">Price Range</option>
+        <option>Up to $1,000,000</option>
+        <option>$1,000,000 - $3,000,000</option>
+        <option>Over $3,000,000</option>
+      </select>
+      <a href="#questions" class="btn btn-search">Sign up</a>
+    </form>
+  </section>
+
+  <!-- ===== СЕКЦИЯ 3: О КОМПАНИИ ===== -->
+  <section class="container about" id="about">
+    <img src="images/about.png" alt="House with pool" class="about-img">
+    <div>
+      <h2>We Help You To Find Your Dream Home</h2>
+      <p>From cozy cottages to luxurious estates, our dedicated team guides you through every step of the journey, ensuring your dream home becomes a reality</p>
+      <div class="stats">
+        <div><b>8K+</b>Houses Available</div>
+        <div><b>6K+</b>Houses Sold</div>
+        <div><b>2K+</b>Trusted Agents</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== СЕКЦИЯ 4: ПОЧЕМУ МЫ ===== -->
+  <section class="container why" id="why">
+    <h2>Why Choose Us</h2>
+    <p class="why-sub">Elevating Your Home Buying Experience with Expertise, Integrity, and Unmatched Personalized Service</p>
+
+    <div class="why-cards">
+      <div class="card why-card">
+        <div class="why-icon"><img src="images/why-1.png" alt=""></div>
+        <h3>Expert Guidance</h3>
+        <p>Benefit from our team's seasoned expertise for a smooth buying experience</p>
+      </div>
+      <div class="card why-card">
+        <div class="why-icon"><img src="images/why-2.png" alt=""></div>
+        <h3>Personalized Service</h3>
+        <p>Our services adapt to your unique needs, making your journey stress-free</p>
+      </div>
+      <div class="card why-card">
+        <div class="why-icon"><img src="images/why-3.png" alt=""></div>
+        <h3>Transparent Process</h3>
+        <p>Stay informed with our clear and honest approach to buying your home</p>
+      </div>
+      <div class="card why-card">
+        <div class="why-icon"><img src="images/why-4.png" alt=""></div>
+        <h3>Exceptional Support</h3>
+        <p>Providing peace of mind with our responsive and attentive customer service</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== СЕКЦИЯ 5: ПОПУЛЯРНЫЕ ДОМА ===== -->
+  <section class="container residences" id="residences">
+    <h2>Our Popular Residences</h2>
+
+    <div class="res-cards">
+      <div class="card res-card">
+        <img src="images/res-1.png" alt="" class="res-img">
+        <div class="res-body">
+          <h3><img src="images/icon-pin.png" alt="">San Francisco, California</h3>
+          <div class="res-info">
+            <span><img src="images/icon-bed.png" alt="">4 Rooms</span>
+            <span><img src="images/icon-area.png" alt="">3,500 sq ft</span>
+          </div>
+          <div class="res-bottom">
+            <a href="#questions" class="btn btn-small">Sign up</a>
+            <b>$2,500,000</b>
+          </div>
+        </div>
+      </div>
+
+      <div class="card res-card">
+        <img src="images/res-2.png" alt="" class="res-img">
+        <div class="res-body">
+          <h3><img src="images/icon-pin.png" alt="">Beverly Hills, California</h3>
+          <div class="res-info">
+            <span><img src="images/icon-bed.png" alt="">3 Rooms</span>
+            <span><img src="images/icon-area.png" alt="">1,500 sq ft</span>
+          </div>
+          <div class="res-bottom">
+            <a href="#questions" class="btn btn-small">Sign up</a>
+            <b>$850,000</b>
+          </div>
+        </div>
+      </div>
+
+      <div class="card res-card">
+        <img src="images/res-3.png" alt="" class="res-img">
+        <div class="res-body">
+          <h3><img src="images/icon-pin.png" alt="">Palo Alto, California</h3>
+          <div class="res-info">
+            <span><img src="images/icon-bed.png" alt="">6 Rooms</span>
+            <span><img src="images/icon-area.png" alt="">4,000 sq ft</span>
+          </div>
+          <div class="res-bottom">
+            <a href="#questions" class="btn btn-small">Sign up</a>
+            <b>$3,700,000</b>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== СЕКЦИЯ 6: ОТЗЫВЫ ===== -->
+  <section class="reviews" id="reviews">
+    <div class="container">
+      <h2>What People Say About Dwello</h2>
+
+      <div class="review-cards" id="review-cards">
+        <div class="card review-card">
+          <img src="images/review-1.png" alt="" class="review-img">
+          <div class="review-body">
+            <div class="review-head">
+              <img src="images/avatar-1.png" alt="" class="avatar">
+              <div><b>Sarah Nguyen</b>San Francisco</div>
+              <span class="rating">★ 5.0</span>
+            </div>
+            <p>Dwello truly cares about their clients. They listened to my needs and preferences and helped me find the perfect home in the Bay Area. Their professionalism and attention to detail are unmatched.</p>
+          </div>
+        </div>
+
+        <div class="card review-card">
+          <img src="images/review-2.png" alt="" class="review-img">
+          <div class="review-body">
+            <div class="review-head">
+              <img src="images/avatar-2.png" alt="" class="avatar">
+              <div><b>Michael Rodriguez</b>San Diego</div>
+              <span class="rating">★ 4.5</span>
+            </div>
+            <p>I had a fantastic experience working with Dwello. Their expertise and personalized service exceeded my expectations. I found my dream home quickly and smoothly. Highly recommended!</p>
+          </div>
+        </div>
+
+        <div class="card review-card">
+          <img src="images/review-3.png" alt="" class="review-img">
+          <div class="review-body">
+            <div class="review-head">
+              <img src="images/avatar-3.png" alt="" class="avatar">
+              <div><b>Emily Johnson</b>Los Angeles</div>
+              <span class="rating">★ 5.0</span>
+            </div>
+            <p>Dwello made my dream of owning a home a reality! Their team provided exceptional support and guided me through every step of the process. I couldn't be happier with my new home!</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Стрелки: листают отзывы -->
+      <div class="arrows">
+        <button class="arrow" onclick="prevReview()">&#8249;</button>
+        <button class="arrow" onclick="nextReview()">&#8250;</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== СЕКЦИЯ 7: ВОПРОСЫ И ФОРМА ===== -->
+  <section class="container questions" id="questions">
+    <h2>Do You Have Any Questions? Get Help From Us</h2>
+
+    <div class="question-links">
+      <a href="#email"><i class="check">✓</i>Chat live with our support team</a>
+      <a href="#footer"><i class="check">✓</i>Browse our FAQ</a>
+    </div>
+
+    <form class="email-form" onsubmit="alert('Thank you! We will contact you soon.'); this.reset(); return false;">
+      <label class="email-box">
+        <img src="images/icon-email.png" alt="">
+        <input type="email" id="email" placeholder="Enter your email address..." required>
+      </label>
+      <button type="submit" class="btn btn-search">Submit</button>
+    </form>
+  </section>
+
+  <!-- ===== СЕКЦИЯ 8: ПОДВАЛ ===== -->
+  <footer class="footer" id="footer">
+    <div class="container footer-box">
+      <div>
+        <img src="images/logo.png" alt="Dwello" class="logo">
+        <p class="footer-text">Bringing you closer to your dream home, one click at a time.</p>
+      </div>
+
+      <div class="footer-col">
+        <h4>About</h4>
+        <a href="#about">Our Story</a>
+        <a href="#about">Careers</a>
+        <a href="#about">Our Team</a>
+        <a href="#about">Resources</a>
+      </div>
+
+      <div class="footer-col">
+        <h4>Support</h4>
+        <a href="#questions">FAQ</a>
+        <a href="#questions">Contact Us</a>
+        <a href="#questions">Help Center</a>
+        <a href="#questions">Terms of Service</a>
+      </div>
+
+      <div class="footer-col">
+        <h4>Find Us</h4>
+        <a href="#residences">Events</a>
+        <a href="#residences">Locations</a>
+        <a href="#questions">Newsletter</a>
+      </div>
+
+      <div class="footer-col">
+        <h4>Our Social</h4>
+        <a href="https://instagram.com" target="_blank"><img src="images/icon-instagram.png" alt="">Instagram</a>
+        <a href="https://facebook.com" target="_blank"><img src="images/icon-facebook.png" alt="">Facebook</a>
+        <a href="https://x.com" target="_blank"><img src="images/icon-twitter.png" alt="">Twitter (x)</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Скрипт для стрелок слайдера отзывов -->
+  <script>
+    var cards = document.getElementById("review-cards");
+
+    function nextReview() {
+      cards.appendChild(cards.firstElementChild);
+    }
+
+    function prevReview() {
+      cards.insertBefore(cards.lastElementChild, cards.firstElementChild);
+    }
+  </script>
+
+</body>
+</html>

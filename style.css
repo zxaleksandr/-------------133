@@ -1,0 +1,653 @@
+/* ===== ОБЩИЕ СТИЛИ ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Montserrat", sans-serif;
+  color: #2b1810;
+  overflow-x: hidden;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+img {
+  display: block;
+}
+
+.container {
+  max-width: 1272px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+h2 {
+  font-size: 40px;
+  font-weight: 700;
+  line-height: 57px;
+}
+
+.card {
+  background: #dec7b9;
+  border-radius: 16px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+/* ===== КНОПКИ ===== */
+.btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 123px;
+  height: 49px;
+  background: #2b1810;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font: 600 16px "Montserrat", sans-serif;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background: #4a2e22;
+}
+
+.btn-big {
+  width: 176px;
+  height: 59px;
+  font-size: 18px;
+}
+
+.btn-search {
+  width: 156px;
+  height: 57px;
+  font-size: 18px;
+}
+
+.btn-small {
+  width: 98px;
+  height: 41px;
+  font-size: 14px;
+}
+
+/* ===== СЕКЦИЯ 1: ШАПКА И ГЛАВНЫЙ ЭКРАН ===== */
+.hero {
+  position: relative;
+  height: 905px;
+  background: #fdf5f0;
+}
+
+.hero-box {
+  position: relative;
+}
+
+.header {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  height: 128px;
+}
+
+.logo {
+  height: 30px;
+}
+
+.menu {
+  display: flex;
+  gap: 66px;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.header-right {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 36px;
+}
+
+.header-right .btn {
+  margin-left: 8px;
+}
+
+.hero-text {
+  margin-top: 118px;
+  max-width: 480px;
+}
+
+.hero-text h1 {
+  font-size: 72px;
+  font-weight: 800;
+  line-height: 86px;
+}
+
+.hero-text p {
+  max-width: 390px;
+  margin: 31px 0 72px;
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 29px;
+}
+
+.hero-img {
+  position: absolute;
+  top: 34px;
+  right: -36px;
+  width: 910px;
+  pointer-events: none;
+}
+
+/* ===== СЕКЦИЯ 2: ПОИСК ===== */
+.search {
+  position: absolute;
+  bottom: -75px;
+  left: 0;
+  right: 0;
+  display: flex;
+  gap: 24px;
+  width: 1069px;
+  margin: 0 auto;
+  padding: 52px 33px 52px 30px;
+  background: #dec7b9;
+  border-radius: 16px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+.search select {
+  flex: 1;
+  height: 57px;
+  padding: 0 18px;
+  border: none;
+  border-radius: 8px;
+  background: #fff no-repeat right 18px center / 18px;
+  color: #2b1810;
+  font: 600 16px "Montserrat", sans-serif;
+  appearance: none;
+  cursor: pointer;
+}
+
+.select-location { background-image: url(images/icon-location.png); }
+.select-type     { background-image: url(images/icon-home.png); }
+.select-price    { background-image: url(images/icon-price.png); }
+
+.search .btn {
+  margin-left: 23px;
+}
+
+/* ===== СЕКЦИЯ 3: О КОМПАНИИ ===== */
+.about {
+  display: flex;
+  align-items: center;
+  gap: 107px;
+  margin-top: 219px;
+}
+
+.about-img {
+  width: 594px;
+  height: 416px;
+  border-radius: 16px;
+  object-fit: cover;
+}
+
+.about h2 {
+  margin-bottom: 28px;
+}
+
+.about p {
+  max-width: 510px;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 29px;
+}
+
+.stats {
+  display: flex;
+  gap: 60px;
+  margin-top: 40px;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.stats b {
+  display: block;
+  font-size: 44px;
+  line-height: 60px;
+}
+
+/* ===== СЕКЦИЯ 4: ПОЧЕМУ МЫ ===== */
+.why {
+  margin-top: 145px;
+  text-align: center;
+}
+
+.why-sub {
+  max-width: 620px;
+  margin: 13px auto 67px;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 29px;
+}
+
+.why-cards {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 44px;
+  text-align: left;
+}
+
+.why-card {
+  min-height: 268px;
+  padding: 24px;
+}
+
+.why-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 84px;
+  height: 84px;
+  margin-bottom: 24px;
+  background: #fdf5f0;
+  border-radius: 14px;
+}
+
+.why-card h3 {
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.why-card p {
+  margin-top: 6px;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 21px;
+}
+
+/* ===== СЕКЦИЯ 5: ПОПУЛЯРНЫЕ ДОМА ===== */
+.residences {
+  margin-top: 142px;
+  text-align: center;
+}
+
+.res-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 59px;
+  margin-top: 64px;
+  text-align: left;
+}
+
+.res-img {
+  width: 100%;
+  height: 356px;
+  border-radius: 16px 16px 0 0;
+  object-fit: cover;
+}
+
+.res-body {
+  padding: 19px 24px 18px;
+}
+
+.res-body h3 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  height: 24px;
+  margin-bottom: 25px;
+  font-size: 17px;
+  font-weight: 700;
+}
+
+.res-body img {
+  width: 20px;
+  height: 20px;
+}
+
+.res-info {
+  display: flex;
+  gap: 39px;
+  height: 24px;
+  margin-bottom: 27px;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.res-info span {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.res-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.res-bottom b {
+  font-size: 22px;
+  font-weight: 700;
+}
+
+/* ===== СЕКЦИЯ 6: ОТЗЫВЫ ===== */
+.reviews {
+  margin-top: 143px;
+  padding: 57px 0;
+  background: #fdf5f0;
+  text-align: center;
+}
+
+.review-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 44px;
+  margin-top: 60px;
+  text-align: left;
+}
+
+.review-card {
+  min-height: 432px;
+  overflow: hidden;
+}
+
+.review-img {
+  width: 100%;
+  height: 170px;
+  object-fit: cover;
+}
+
+.review-body {
+  padding: 29px 24px 36px;
+}
+
+.review-head {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 24px;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.review-head > div {
+  flex: 1;
+}
+
+.review-head b {
+  display: block;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.avatar {
+  width: 58px;
+  height: 58px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.rating {
+  padding: 3px 8px;
+  background: #fdf5f0;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.review-body p {
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 22px;
+}
+
+.arrows {
+  display: flex;
+  justify-content: center;
+  gap: 36px;
+  margin-top: 43px;
+}
+
+.arrow {
+  width: 58px;
+  height: 58px;
+  border: none;
+  border-radius: 50%;
+  background: #2b1810;
+  color: #fff;
+  font-size: 30px;
+  cursor: pointer;
+}
+
+.arrow:hover {
+  background: #4a2e22;
+}
+
+/* ===== СЕКЦИЯ 7: ВОПРОСЫ И ФОРМА ===== */
+.questions {
+  margin: 144px auto 146px;
+  text-align: center;
+}
+
+.question-links {
+  display: flex;
+  justify-content: center;
+  gap: 66px;
+  margin: 31px 0 66px;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.question-links a {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.check {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 18px;
+  height: 18px;
+  border: 1.5px solid #2b1810;
+  border-radius: 50%;
+  font-size: 10px;
+  font-style: normal;
+}
+
+.email-form {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.email-box {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 504px;
+  height: 59px;
+  padding: 0 24px;
+  background: #dec7b9;
+  border-radius: 8px;
+}
+
+.email-box img {
+  width: 20px;
+}
+
+.email-box input {
+  flex: 1;
+  border: none;
+  outline: none;
+  background: none;
+  color: #2b1810;
+  font: 500 15px "Montserrat", sans-serif;
+}
+
+.email-box input::placeholder {
+  color: #2b1810;
+}
+
+.email-form .btn {
+  height: 59px;
+}
+
+/* ===== СЕКЦИЯ 8: ПОДВАЛ ===== */
+.footer {
+  min-height: 541px;
+  padding-top: 86px;
+  background: #dec7b9;
+}
+
+.footer-box {
+  display: grid;
+  grid-template-columns: 367px 201px 209px 200px 1fr;
+}
+
+.footer-text {
+  max-width: 215px;
+  margin-top: 14px;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 23px;
+}
+
+.footer-col h4 {
+  margin-bottom: 26px;
+  font-size: 17px;
+  font-weight: 700;
+}
+
+.footer-col a {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 29px;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.footer-col a:hover {
+  text-decoration: underline;
+}
+
+.footer-col img {
+  width: 24px;
+  height: 24px;
+}
+
+/* ===== ШИРОКИЕ ЭКРАНЫ ===== */
+/* В макете сетка домов чуть шире контейнера — повторяем это */
+@media (min-width: 1400px) {
+  .res-cards {
+    margin-right: -35px;
+  }
+}
+
+/* ===== ПЛАНШЕТ ===== */
+@media (max-width: 1100px) {
+  .hero {
+    height: auto;
+    padding-bottom: 60px;
+  }
+
+  .hero-text {
+    margin-top: 40px;
+  }
+
+  .hero-img {
+    position: static;
+    width: 100%;
+    margin-top: 30px;
+  }
+
+  .search {
+    position: static;
+    flex-wrap: wrap;
+    width: auto;
+    margin: 0 20px;
+    padding: 30px;
+  }
+
+  .search select {
+    min-width: 200px;
+  }
+
+  .search .btn {
+    margin-left: 0;
+  }
+
+  .about {
+    flex-direction: column;
+    gap: 40px;
+    margin-top: 80px;
+  }
+
+  .about-img {
+    width: 100%;
+    height: auto;
+  }
+
+  .why-cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .res-cards,
+  .review-cards {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+  }
+
+  .footer-box {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 40px;
+  }
+}
+
+/* ===== ТЕЛЕФОН ===== */
+@media (max-width: 700px) {
+  .menu {
+    display: none;
+  }
+
+  .header {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .hero-text h1 {
+    font-size: 44px;
+    line-height: 54px;
+  }
+
+  h2 {
+    font-size: 28px;
+    line-height: 38px;
+  }
+
+  .why-cards,
+  .res-cards,
+  .review-cards {
+    grid-template-columns: 1fr;
+  }
+
+  .question-links,
+  .email-form {
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+  }
+
+  .email-box {
+    width: 100%;
+  }
+}
